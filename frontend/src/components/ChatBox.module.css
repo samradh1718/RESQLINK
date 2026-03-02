@@ -1,0 +1,111 @@
+.chatContainer {
+  display: flex;
+  flex-direction: column;
+  height: 350px;
+  background-color: var(--secondary-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  font-family: var(--font-main);
+}
+
+.messagesList {
+  flex-grow: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.noMessages {
+  text-align: center;
+  color: var(--text-muted);
+  font-style: italic;
+  margin: auto;
+}
+
+.messageWrapper {
+  display: flex;
+  flex-direction: column;
+  max-width: 80%;
+}
+
+.myMessage {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.theirMessage {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.senderName {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.messageBubble {
+  padding: 8px 12px;
+  border-radius: 12px;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.myMessage .messageBubble {
+  background-color: #4285F4;
+  color: white;
+  border-bottom-right-radius: 0;
+}
+
+.theirMessage .messageBubble {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-bottom-left-radius: 0;
+}
+
+.inputArea {
+  display: flex;
+  padding: 10px;
+  background-color: var(--bg-color);
+  border-top: 1px solid var(--border-color);
+}
+
+.messageInput {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  outline: none;
+}
+
+.messageInput:focus {
+  border-color: var(--primary-color);
+}
+
+.sendButton {
+  margin-left: 10px;
+  padding: 0 15px;
+  background-color: #34A853;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.sendButton:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.sendButton:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+  opacity: 0.5;
+}

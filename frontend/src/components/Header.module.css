@@ -1,0 +1,76 @@
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  text-shadow: 0 0 10px var(--primary-color);
+  font-weight: bold;
+}
+
+.header nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 1rem;
+  transition: color 0.3s ease;
+  vertical-align: middle;
+  /* Helps align text and buttons */
+}
+
+.header nav a:hover {
+  color: var(--primary-color);
+}
+
+.adminLink {
+  color: #ffc107 !important;
+  /* Standout color for admin link */
+  font-weight: bold;
+}
+
+.adminLink:hover {
+  color: #fff !important;
+}
+
+.actionButton {
+
+
+
+  transition: all 0.3s ease;
+}
+
+.actionButton:hover {
+  background-color: var(--primary-color);
+  color: #000;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 10px;
+  }
+
+  .header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .header nav a {
+    margin-left: 0;
+    margin: 5px;
+  }
+}

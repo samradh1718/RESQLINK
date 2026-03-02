@@ -1,0 +1,134 @@
+.adminContainer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 6rem 2rem 2rem 2rem;
+  background-color: #050505;
+}
+
+.contentBox {
+  width: 100%;
+  max-width: 1200px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 2rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.tabContainer {
+  display: flex;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  margin-bottom: 2rem;
+}
+
+.tabButton {
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #a0a0a0;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.tabButton:hover {
+  color: #fff;
+}
+
+.activeTab {
+  color: var(--primary-color);
+  border-bottom-color: var(--primary-color);
+}
+
+.tabContent {
+  min-height: 300px;
+}
+
+.noApplications {
+  text-align: center;
+  font-style: italic;
+  color: #a0a0a0;
+  padding: 2rem 0;
+}
+
+.userTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.userTable th, .userTable td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.userTable th {
+  color: var(--primary-color);
+}
+
+.verifyButton {
+  padding: 0.5rem 1rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.verifyButton:hover {
+  background-color: #66bb6a;
+}
+
+.tag {
+  padding: 0.3rem 0.6rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.SOS {
+  background-color: #e53935;
+}
+.InfrastructureDamage {
+  background-color: #ff9800;
+}
+.StrandedCivilians {
+  background-color: #2196f3;
+}
+.Other {
+  background-color: #9e9e9e;
+}
+.New {
+  background-color: #fdd835;
+  color: #000;
+}
+
+.dispatchButton {
+  padding: 0.5rem 1rem;
+  background-color: #2196f3; /* Blue for action */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.dispatchButton:hover {
+  background-color: #42a5f5;
+}
